@@ -1,4 +1,4 @@
-# media-library-demo
+# Media Library Demo
 
 This project is a small full-stack search demo built with `Next.js`, `TypeScript` and `Tailwind CSS`.
 

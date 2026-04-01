@@ -12,6 +12,8 @@ I did not add an inverted index in this version. At the moment, each item is pre
 
 If new data was added every minute, the current approach would still be fine. Each new item could be normalized and processed before being inserted into the in-memory collection, so it would become searchable without rebuilding the whole dataset. If keeping the UI fresh was important, I would likely add a polling mechanism on the frontend so new items can appear without requiring a manual refresh.
 
+<img width="1512" height="861" alt="image" src="https://github.com/user-attachments/assets/b2e15b48-62de-4ef6-8d04-e314dac5a301" />
+
 ## Installation
 
 ```bash
